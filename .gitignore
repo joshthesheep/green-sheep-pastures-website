@@ -1,0 +1,20 @@
+# OS-specific
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors/IDEs
+.vscode/
+.idea/
+
+# Logs and env
+*.log
+.env
+
+# Node (in case tooling is added later)
+node_modules/
+
+# Build artifacts (not used today, safe defaults)
+dist/
+build/
+out/

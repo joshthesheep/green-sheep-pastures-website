@@ -1,0 +1,145 @@
+/* Basic html and body styles */
+html {
+    font-size: 16px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: lightgreen;
+}
+
+/* Header styles */
+header {
+    background-color: lightblue;
+    color: maroon;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    padding: 1rem;
+}
+
+header h1 {
+    font-size: 3rem;
+    height: auto;
+}
+
+/* Navigation styles */
+nav {
+    background-color: lightgreen;
+    padding: 0.5rem 0;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 1rem;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-left: 5px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: black;
+    transition: color 0.2s;
+}
+
+nav ul li a:hover {
+    color: violet;
+}
+
+/* Main container styles */
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 52px;
+    overflow: visible;
+    padding: 0;
+    text-align: center;
+    background-image: url('../images/Sheep in Green Pasture.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* Section styles */
+section {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    overflow: visible;
+}
+.home {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}
+.home h2 {
+    font-size: 2rem;
+    background-color: aqua;
+}
+.tagline {
+    color: black;
+    background-color: aqua;
+}
+.infoSection {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: large;
+}
+.infoSection h2,
+.infoSection p {
+    color: black;
+    background-color: aqua;
+    margin: 0rem;
+}
+.Section1,
+.Section2 {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0, 0, 0, 0;
+    gap: 2rem;
+}
+.Section2 {
+    flex-direction: row-reverse;
+}
+.SectionTxt1,
+.SectionTxt2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-center;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0, 0, 0, 0;
+    padding: 0, 1rem, 0, 1rem;
+}
+
+/* Footer styles */
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    position: sticky;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 20px;
+    width: 100%;
+}
